@@ -1,0 +1,1 @@
+Ini adalah data / konten teks dari server yang diload menggunakan AJAX!
